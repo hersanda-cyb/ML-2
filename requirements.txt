@@ -1,0 +1,13 @@
+torch
+torchvision
+timm
+numpy
+matplotlib
+Pillow
+opencv-python
+fastapi
+uvicorn
+python-multipart
+requests
+insightface
+onnxruntime
